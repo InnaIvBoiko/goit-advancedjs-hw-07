@@ -5,15 +5,16 @@
 */
 
 class Student {
-  public name: string;
-  public age: number;
-  public grade: string;
-
-  constructor(name: string, age: number, grade: string) {
-    this.name = name;
-    this.age = age;
-    this.grade = grade;
-  }
+  constructor(
+    public name: string,
+    public age: number,
+    public grade: string
+  ) {}
 }
+
+// тестування класу
+const student = new Student('Anna', 20, 'A');
+console.log(student);
+console.log(`${student.name}, ${student.age} years, grade ${student.grade}`);
 
 export {};
